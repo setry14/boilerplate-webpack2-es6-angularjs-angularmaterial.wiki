@@ -1,3 +1,4 @@
+## NOTES: 
 This Boiler Plate (referenced throughout the app as BP | Bp | bp) is running the following stack:
 -   Webpack 2 
 -   ES2015 (ES6)
