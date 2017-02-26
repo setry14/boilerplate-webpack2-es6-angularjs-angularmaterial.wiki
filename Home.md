@@ -1,3 +1,5 @@
+# Boiler Plate served with Webpack2 | ES2015 | AngularJS | Angular Material
+
 ## NOTES: 
 This Boiler Plate (referenced throughout the app as BP | Bp | bp) is running the following stack:
 -   Webpack 2 
