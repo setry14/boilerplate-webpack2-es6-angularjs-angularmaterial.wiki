@@ -5,14 +5,14 @@ This Boiler Plate (referenced throughout the app as BP | Bp | bp) is running the
 -   Angular Material
 
 
-**INSTALL:** 
+##INSTALL:
 Follow these steps to install this app
 -   Clone this repo from GIT
 -   cd to cloned directory
 -   npm install
 
 
-**LAUNCH: **
+## LAUNCH:
 To launch the app in DevServer mode key in this command 
 -	npm run DevServer
 -	In browser key in the URL which the above command generated
