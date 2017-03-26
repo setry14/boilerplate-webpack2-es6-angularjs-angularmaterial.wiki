@@ -1,11 +1,13 @@
 # Boiler Plate served with Webpack2 | ES2015 | AngularJS | Angular Material
 
+**[Keeping it simple with ES6 and AngularJS Components](https://medium.com/@sumeetsethi.asm/keeping-it-simple-with-es6-and-angularjs-components-28e56b2758ab#.jk6xp21zm)**
+
 ## NOTES: 
 This Boiler Plate (referenced throughout the app as BP | Bp | bp) is running the following stack:
 -   Webpack 2 
 -   ES2015 (ES6)
--   AngularJS  
--   Angular Material
+-   AngularJS @ 1.5.11
+-   Angular Material @ 1.1.3
 
 
 ##INSTALL:
